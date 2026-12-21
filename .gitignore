@@ -1,0 +1,11 @@
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+artifacts/
+node_modules/
+.DS_Store
+!frontend/.env.production
+frontend/.env.local
+.vercel
+runs/
